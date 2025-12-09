@@ -1,0 +1,8 @@
+{
+  "products": [
+    { "id": 1, "name": "Giày Nike", "price": 120, "image": "https://picsum.photos/200/220?random=1" },
+    { "id": 2, "name": "Giày Adidas", "price": 150, "image": "https://picsum.photos/200/220?random=2" },
+    { "id": 3, "name": "Giày Puma", "price": 100, "image": "https://picsum.photos/200/220?random=3" },
+    { "id": 4, "name": "Giày Reebok", "price": 130, "image": "https://picsum.photos/200/220?random=4" }
+  ]
+}
